@@ -33,7 +33,7 @@ An end-to-end machine learning pipeline to classify resumes from unstructured `.
 
 ---
 👨‍💻 Author
-Built by Raghav for Piramal Finance Hackathon 2024
-📫 Contact: [raghavmour8@gmail.com]
+Built by Molik Agarwal for Piramal Finance Hackathon 2024
+📫 Contact: [molik.agarwal26@gmail.com]
 
 
